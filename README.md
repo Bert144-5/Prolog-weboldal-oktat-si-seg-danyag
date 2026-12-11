@@ -1,1 +1,1 @@
-# Prolog-weboldal-oktat-si-seg-danyag
+# Prolog-weboldal-oktatási-segédanyag
